@@ -1,0 +1,38 @@
+[project]
+name = "deepseek-stream-conformance"
+version = "0.1.0"
+description = "CPU-first streaming conformance tests for DeepSeek protocol implementations"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Weigang Geng", email = "3356786+gengwg@users.noreply.github.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "deepseek-recipe==0.2.0",
+]
+
+[project.scripts]
+deepseek-stream-conformance = "deepseek_stream_conformance:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv.build-backend]
+source-include = [
+    ".github/workflows/ci.yml",
+    "LICENSE",
+    "docs/**",
+    "rust-adapter/Cargo.toml",
+    "rust-adapter/Cargo.lock",
+    "rust-adapter/rust-toolchain.toml",
+    "rust-adapter/src/**",
+    "tests/**",
+]
