@@ -97,7 +97,7 @@ jobs:
           curl --fail --location --silent --show-error "$url" \
             --output "$DEEPSEEK_STREAM_CONFORMANCE_TOKENIZER_FILE"
           printf '%s  %s\n' \
-            "81f64d1248a68ce3663e07ab3ee48b851e5df0e32d27cb98e4c9a268151e8d99" \
+            "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b" \
             "$DEEPSEEK_STREAM_CONFORMANCE_TOKENIZER_FILE" |
             sha256sum --check -
       - name: Run all integration tests
