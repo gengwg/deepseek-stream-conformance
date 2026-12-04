@@ -61,8 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      DEEPSEEK_STREAM_CONFORMANCE_TOKENIZER_FILE: >-
-        ${{ runner.temp }}/tokenizer.json
+      DEEPSEEK_STREAM_CONFORMANCE_TOKENIZER_FILE: tokenizer.json
       TOKENIZER_MODEL: DeepSeek-V4.1-Flash-1017
       TOKENIZER_REVISION: >-
         08c8657f02291e11b6f6b63e0e16014f8e748518
